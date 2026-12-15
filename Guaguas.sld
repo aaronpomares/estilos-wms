@@ -14,7 +14,7 @@
               <Mark>
                 <WellKnownName>circle</WellKnownName>
                 <Fill>
-                  <CssParameter name="fill">#00AA00</CssParameter>
+                  <CssParameter name="fill">#00FFFF</CssParameter>
                 </Fill>
                 <Stroke>
                   <CssParameter name="stroke">#006600</CssParameter>
