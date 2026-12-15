@@ -21,7 +21,7 @@
                   <CssParameter name="stroke-width">1</CssParameter>
                 </Stroke>
               </Mark>
-              <Size>10</Size>
+              <Size>5</Size>
             </Graphic>
           </PointSymbolizer>
         </Rule>
