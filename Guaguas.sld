@@ -13,7 +13,7 @@
           <PointSymbolizer>
             <Graphic>
               <ExternalGraphic>
-                <OnlineResource xlink:type="simple" xlink:href="https://raw.githubusercontent.com/aaronpomares/estilos-wms/main/bus.png"/>
+                <OnlineResource xlink:type="simple" xlink:href="https://github.com/aaronpomares/estilos-wms/blob/main/BUS01.png"/>
                 <Format>image/png</Format>
               </ExternalGraphic>
               <Size>20</Size>
