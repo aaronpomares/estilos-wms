@@ -29,7 +29,7 @@
                     #006600
                   </CssParameter>
                   <CssParameter name="stroke-width">
-                    0.5
+                    0.2
                   </CssParameter>
                 </Stroke>
               </Mark>
