@@ -5,8 +5,8 @@
   <NamedLayer>
     <Name>POSICION_GUAGUAS</Name>
     <UserStyle>
-      <Name>guaguas_marcador_vehiculo</Name>
-      <Title>Guaguas con marcador direccional</Title>
+      <Name>guaguas_triangulo_linea</Name>
+      <Title>Guaguas con triangulo y numero de linea</Title>
       <FeatureTypeStyle>
         <Rule>
           <PointSymbolizer>
@@ -21,9 +21,40 @@
                   <CssParameter name="stroke-width">1.5</CssParameter>
                 </Stroke>
               </Mark>
-              <Size>12</Size>
+              <Size>14</Size>
             </Graphic>
           </PointSymbolizer>
+          <TextSymbolizer>
+            <Label>
+              <ogc:PropertyName>Línea</ogc:PropertyName>
+            </Label>
+            <Font>
+              <CssParameter name="font-family">Arial</CssParameter>
+              <CssParameter name="font-size">10</CssParameter>
+              <CssParameter name="font-weight">bold</CssParameter>
+            </Font>
+            <LabelPlacement>
+              <PointPlacement>
+                <AnchorPoint>
+                  <AnchorPointX>0.5</AnchorPointX>
+                  <AnchorPointY>0.0</AnchorPointY>
+                </AnchorPoint>
+                <Displacement>
+                  <DisplacementX>0</DisplacementX>
+                  <DisplacementY>9</DisplacementY>
+                </Displacement>
+              </PointPlacement>
+            </LabelPlacement>
+            <Halo>
+              <Radius>1.5</Radius>
+              <Fill>
+                <CssParameter name="fill">#FFFFFF</CssParameter>
+              </Fill>
+            </Halo>
+            <Fill>
+              <CssParameter name="fill">#004400</CssParameter>
+            </Fill>
+          </TextSymbolizer>
         </Rule>
       </FeatureTypeStyle>
     </UserStyle>
