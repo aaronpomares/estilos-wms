@@ -18,10 +18,10 @@
                 </Fill>
                 <Stroke>
                   <CssParameter name="stroke">#EAFF00</CssParameter>
-                  <CssParameter name="stroke-width">5</CssParameter>
+                  <CssParameter name="stroke-width">1</CssParameter>
                 </Stroke>
               </Mark>
-              <Size>5</Size>
+              <Size>15</Size>
             </Graphic>
           </PointSymbolizer>
         </Rule>
