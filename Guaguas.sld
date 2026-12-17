@@ -17,7 +17,7 @@
                   <CssParameter name="fill">#00AA00</CssParameter>
                 </Fill>
                 <Stroke>
-                  <CssParameter name="stroke">#FF00FF</CssParameter>
+                  <CssParameter name="stroke">#000000</CssParameter>
                   <CssParameter name="stroke-width">1.5</CssParameter>
                 </Stroke>
               </Mark>
