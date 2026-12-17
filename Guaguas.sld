@@ -5,8 +5,8 @@
   <NamedLayer>
     <Name>POSICION_GUAGUAS</Name>
     <UserStyle>
-      <Name>guaguas_triangulo_linea</Name>
-      <Title>Guaguas con triangulo y numero de linea</Title>
+      <Name>guaguas_triangulo</Name>
+      <Title>Guaguas triangulo verde</Title>
       <FeatureTypeStyle>
         <Rule>
           <PointSymbolizer>
@@ -14,30 +14,19 @@
               <Mark>
                 <WellKnownName>triangle</WellKnownName>
                 <Fill>
-                  <CssParameter name="fill">#635075</CssParameter>
+                  <CssParameter name="fill">#00AA00</CssParameter>
                 </Fill>
                 <Stroke>
-                  <CssParameter name="stroke">#000000</CssParameter>
+                  <CssParameter name="stroke">#FFFFFF</CssParameter>
                   <CssParameter name="stroke-width">1.5</CssParameter>
                 </Stroke>
               </Mark>
               <Size>14</Size>
             </Graphic>
           </PointSymbolizer>
-      </FeatureTypeStyle>
-      <FeatureTypeStyle>
-        <Rule>
-          <TextSymbolizer>
-            <Label>TEST</Label>
-            <Fill>
-              <CssParameter name="fill">#000000</CssParameter>
-            </Fill>
-          </TextSymbolizer>
-        </Rule>
-      </FeatureTypeStyle>
-          </TextSymbolizer>
         </Rule>
       </FeatureTypeStyle>
     </UserStyle>
   </NamedLayer>
 </StyledLayerDescriptor>
+
