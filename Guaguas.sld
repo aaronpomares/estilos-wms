@@ -5,10 +5,11 @@
   <NamedLayer>
     <Name>POSICION_GUAGUAS</Name>
     <UserStyle>
-      <Name>guaguas_triangulo_test</Name>
-      <Title>Guaguas triangulo verde con etiqueta</Title>
+      <Name>guaguas_triangulo</Name>
+      <Title>Guaguas triangulo verde</Title>
       <FeatureTypeStyle>
         <Rule>
+          <Title>Guaguas</Title>
           <PointSymbolizer>
             <Graphic>
               <Mark>
@@ -24,16 +25,6 @@
               <Size>14</Size>
             </Graphic>
           </PointSymbolizer>
-        </Rule>
-      </FeatureTypeStyle>
-      <FeatureTypeStyle>
-        <Rule>
-          <TextSymbolizer>
-            <Label>TEST</Label>
-            <Fill>
-              <CssParameter name="fill">#000000</CssParameter>
-            </Fill>
-          </TextSymbolizer>
         </Rule>
       </FeatureTypeStyle>
     </UserStyle>
