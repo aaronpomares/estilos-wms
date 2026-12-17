@@ -26,7 +26,7 @@
           </PointSymbolizer>
           <TextSymbolizer>
             <Label>
-              <ogc:PropertyName>id_linea</ogc:PropertyName>
+              <ogc:PropertyName>cod_linea</ogc:PropertyName>
             </Label>
             <Font>
               <CssParameter name="font-family">Arial</CssParameter>
