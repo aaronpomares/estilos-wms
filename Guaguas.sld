@@ -26,7 +26,7 @@
           </PointSymbolizer>
           <TextSymbolizer>
             <Label>
-              <ogc:PropertyName>Línea</ogc:PropertyName>
+              <ogc:PropertyName>LINEA</ogc:PropertyName>
             </Label>
             <Font>
               <CssParameter name="font-family">Arial</CssParameter>
