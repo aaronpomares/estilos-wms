@@ -14,7 +14,7 @@
               <Mark>
                 <WellKnownName>triangle</WellKnownName>
                 <Fill>
-                  <CssParameter name="fill">#00FF00</CssParameter>
+                  <CssParameter name="fill">#f7f7f7</CssParameter>
                 </Fill>
                 <Stroke>
                   <CssParameter name="stroke">#000000</CssParameter>
@@ -26,7 +26,7 @@
           </PointSymbolizer>
           <TextSymbolizer>
             <Label>
-              <ogc:PropertyName>linea</ogc:PropertyName>
+              <ogc:PropertyName>id_linea</ogc:PropertyName>
             </Label>
             <Font>
               <CssParameter name="font-family">Arial</CssParameter>
