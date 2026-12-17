@@ -24,34 +24,17 @@
               <Size>14</Size>
             </Graphic>
           </PointSymbolizer>
+      </FeatureTypeStyle>
+      <FeatureTypeStyle>
+        <Rule>
           <TextSymbolizer>
-              <Label>TEST</Label>
-            <Font>
-              <CssParameter name="font-family">Arial</CssParameter>
-              <CssParameter name="font-size">10</CssParameter>
-              <CssParameter name="font-weight">bold</CssParameter>
-            </Font>
-            <LabelPlacement>
-              <PointPlacement>
-                <AnchorPoint>
-                  <AnchorPointX>0.5</AnchorPointX>
-                  <AnchorPointY>0.0</AnchorPointY>
-                </AnchorPoint>
-                <Displacement>
-                  <DisplacementX>0</DisplacementX>
-                  <DisplacementY>9</DisplacementY>
-                </Displacement>
-              </PointPlacement>
-            </LabelPlacement>
-            <Halo>
-              <Radius>1.5</Radius>
-              <Fill>
-                <CssParameter name="fill">#FFFFFF</CssParameter>
-              </Fill>
-            </Halo>
+            <Label>TEST</Label>
             <Fill>
-              <CssParameter name="fill">#004400</CssParameter>
+              <CssParameter name="fill">#000000</CssParameter>
             </Fill>
+          </TextSymbolizer>
+        </Rule>
+      </FeatureTypeStyle>
           </TextSymbolizer>
         </Rule>
       </FeatureTypeStyle>
