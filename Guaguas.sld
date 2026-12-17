@@ -25,9 +25,7 @@
             </Graphic>
           </PointSymbolizer>
           <TextSymbolizer>
-            <Label>
-              <ogc:PropertyName>cod_linea</ogc:PropertyName>
-            </Label>
+              <Label>TEST</Label>
             <Font>
               <CssParameter name="font-family">Arial</CssParameter>
               <CssParameter name="font-size">10</CssParameter>
